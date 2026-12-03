@@ -1,0 +1,76 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Metadata section -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Profile</title>
+</head>
+
+<body>
+
+    <header>
+        <h1>Aarush Kuthari Profile</h1>
+    </header>
+
+    <main>
+
+        <section>
+            <h2>About Me</h2>
+
+            <p>
+                Welcome to my personal webpage! I am a
+                <strong>student</strong> who is passionate about
+                technology, programming, and exploring new things.
+            </p>
+
+            <p>
+                I enjoy learning new skills, discovering
+                <em>creative</em> ideas, and improving my knowledge
+                of technology.
+            </p>
+        </section>
+
+        <section>
+            <h2>Hobbies & Interests</h2>
+
+            <p>Here are a few things I like to do in my free time:</p>
+
+            <p>
+                <b>Gaming:</b> Exploring different games and enjoying new experiences.<br>
+                <i>Music:</i> Listening to my favourite songs.<br>
+                Travelling: Exploring new places and cultures.<br>
+                Technology: Learning about new technologies.
+            </p>
+        </section>
+
+        <section>
+            <h2>My Skills</h2>
+
+            <p>
+                I have basic knowledge of <strong>C programming and html</strong>
+                and I am interested in learning more about coding
+                and web development.
+            </p>
+        </section>
+
+        <section>
+            <h2>Get In Touch</h2>
+
+            <p>
+                I am always interested in learning new things,
+                exploring ideas, and connecting with people
+                who share similar interests.
+            </p>
+
+            <p>
+                You can check out my work on my
+                <a href="https://github.com/" target="_blank">GitHub Profile</a>.
+            </p>
+        </section>
+
+    </main>
+
+</body>
+</html>
