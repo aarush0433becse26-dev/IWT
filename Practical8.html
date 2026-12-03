@@ -1,0 +1,116 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ABC College Portal</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 16px;
+            color: #222;
+            background-color: #f5f5f5;
+        }
+
+        header, section, footer {
+            background-color: white;
+            padding: 16px;
+            margin-bottom: 16px;
+            border: 1px solid #ddd;
+        }
+
+        header {
+            text-align: center;
+        }
+
+        nav a {
+            margin: 6px 10px;
+            color: #174a7e;
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+        }
+
+        label {
+            display: block;
+            margin-top: 12px;
+        }
+
+        input, textarea {
+            width: 100%;
+            max-width: 450px;
+            padding: 8px;
+        }
+
+        button {
+            margin-top: 12px;
+            padding: 8px 12px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>ABC College Portal</h1>
+
+        <nav aria-label="Main navigation">
+            <a href="#home">Home</a>
+            <a href="#notice">Notices</a>
+            <a href="#services">Services</a>
+            <a href="#feedback">Feedback</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <section id="home">
+            <h2>Welcome to ABC College</h2>
+            <p>Get college updates and access important student information.</p>
+            <img src="images.jpg" alt="College Campus">
+        </section>
+
+        <section id="notice">
+            <h2>Latest Notices</h2>
+            <h3>Examination Update</h3>
+            <p>Students should check their examination schedule regularly.</p>
+        </section>
+
+        <section id="services">
+            <h2>Student Services</h2>
+            <button type="button">Check Courses</button>
+            <button type="button">View Results</button>
+        </section>
+
+        <section id="feedback">
+            <h2>Student Feedback</h2>
+
+            <form>
+                <label for="name">Your Name</label>
+                <input type="text" id="name" name="name" required>
+
+                <label for="message">Your Feedback</label>
+                <textarea id="message" name="message" rows="4" required></textarea>
+
+                <button type="submit">Send Feedback</button>
+            </form>
+
+            <p>Thank you for your valuable feedback.</p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 ABC College</p>
+    </footer>
+
+</body>
+
+</html>
