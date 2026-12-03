@@ -1,0 +1,89 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Campus Events</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background-color: lightgray;
+            text-align: center;
+        }
+
+        h1 {
+            color: navy;
+        }
+
+        .event {
+            background: white;
+            width: 250px;
+            padding: 15px;
+            margin: 20px auto;
+            border: 1px solid gray;
+        }
+
+        .event::before {
+            content: "★ Upcoming Event";
+            color: blue;
+            font-weight: bold;
+        }
+
+        h2::after {
+            content: " ★";
+            color: orange;
+        }
+
+        img {
+            width: 100%;
+            height: 140px;
+        }
+
+        a {
+            color: white;
+            background: navy;
+            padding: 8px;
+            text-decoration: none;
+        }
+
+        a:hover {
+            background: orange;
+        }
+
+        a:focus {
+            outline: 3px solid orange;
+        }
+
+        .event:first-child {
+            border: 2px solid navy;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>ABC College Events</h1>
+
+    <div class="event">
+        <img src="music.jpg" alt="Music Event">
+        <h2>Music Night</h2>
+        <p>Enjoy live music performances.</p>
+        <a href="#music">View Details</a>
+    </div>
+
+    <div class="event">
+        <img src="science.jpg" alt="Science Exhibition">
+        <h2>Science Exhibition</h2>
+        <p>Explore creative science projects.</p>
+        <a href="#science">View Details</a>
+    </div>
+
+    <div class="event">
+        <img src="sports.jpg" alt="Sports Event">
+        <h2>Sports Day</h2>
+        <p>Enjoy exciting college sports activities.</p>
+        <a href="#sports">View Details</a>
+    </div>
+
+</body>
+</html>
